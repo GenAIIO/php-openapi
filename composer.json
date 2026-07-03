@@ -1,0 +1,40 @@
+{
+    "name": "genai/openapi",
+    "version": "1.0.0",
+    "description": "Generates an OpenAPI 3 document at build time from your #[RestController] routes, request-body Forms/DTOs and validation constraints — baked into a reflection-free Cache\\OpenApi — and ships a controller that serves /openapi.json and a Swagger UI page at /docs. PHP 5.3-safe at runtime.",
+    "type": "library",
+    "license": "MIT",
+    "repositories": [
+        { "type": "path", "url": "../php-attribute" },
+        { "type": "path", "url": "../php-container" },
+        { "type": "path", "url": "../php-property" },
+        { "type": "path", "url": "../php-di" },
+        { "type": "path", "url": "../php-http" },
+        { "type": "path", "url": "../php-routing" },
+        { "type": "path", "url": "../php-view" },
+        { "type": "path", "url": "../php-web" },
+        { "type": "path", "url": "../php-boot" }
+    ],
+    "require": {
+        "php": ">=5.3.0",
+        "genai/web": "*",
+        "genai/http": "*",
+        "genai/boot": "*"
+    },
+    "suggest": {
+        "genai/attribute": "PHP 8 build-time scanning of routes/DTOs via GenAI\\OpenApi\\Processor\\OpenApiProcessor.",
+        "genai/di": "Auto-wires the docs controller (scanned bundle).",
+        "genai/validation": "Reads #[NotBlank]/#[Email]/#[Length]/... on Form fields into schema facets (required/format/minLength)."
+    },
+    "extra": {
+        "genai": {
+            "processors": ["GenAI\\OpenApi\\Processor\\OpenApiProcessor"],
+            "scan": ["GenAI\\OpenApi\\Web"]
+        }
+    },
+    "autoload": {
+        "psr-4": {
+            "GenAI\\OpenApi\\": "src/"
+        }
+    }
+}
