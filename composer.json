@@ -3,7 +3,7 @@
     "version": "1.0.0",
     "description": "Generates an OpenAPI 3 document at build time from your #[RestController] routes, request-body Forms/DTOs and validation constraints — baked into a reflection-free Cache\\OpenApi — and ships a controller that serves /openapi.json and a Swagger UI page at /docs. PHP 5.3-safe at runtime.",
     "type": "library",
-    "license": "MIT",
+    "license": "Apache-2.0",
     "repositories": [
         { "type": "path", "url": "../php-attribute" },
         { "type": "path", "url": "../php-container" },
