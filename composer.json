@@ -3,17 +3,6 @@
     "description": "Generates an OpenAPI 3 document at build time from your #[RestController] routes, request-body Forms/DTOs and validation constraints — baked into a reflection-free Cache\\OpenApi — and ships a controller that serves /openapi.json and a Swagger UI page at /docs. PHP 5.3-safe at runtime.",
     "type": "library",
     "license": "Apache-2.0",
-    "repositories": [
-        { "type": "path", "url": "../php-attribute" },
-        { "type": "path", "url": "../php-container" },
-        { "type": "path", "url": "../php-property" },
-        { "type": "path", "url": "../php-di" },
-        { "type": "path", "url": "../php-http" },
-        { "type": "path", "url": "../php-routing" },
-        { "type": "path", "url": "../php-view" },
-        { "type": "path", "url": "../php-web" },
-        { "type": "path", "url": "../php-boot" }
-    ],
     "require": {
         "php": ">=5.3.0",
         "genai/web": "*",
